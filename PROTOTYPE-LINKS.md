@@ -1,8 +1,9 @@
 # YASBe 原型链接总览
 
-## 客户端 · VA 出金
+## 客户端 · 收款地址簿
 
-- [选择与添加收款账户](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/va-withdraw/index.html)
+- [银行账户 · VA 出金](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/va-withdraw/index.html#bank)
+- [加密钱包 · 选择收款地址](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/va-withdraw/index.html#crypto)
 
 ## 管理端 · 交易监控（2026-11-23）
 
