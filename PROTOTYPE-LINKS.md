@@ -1,5 +1,12 @@
 # YASBe 原型链接总览
 
+## 双端 · MetaComp 三币种人工法币业务
+
+- [客户法币账户](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/MetaComp法币通道/index.html)
+- [管理端开户申请](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/MetaComp法币通道/opening.html)
+- [管理端入金申请](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/MetaComp法币通道/deposit.html)
+- [管理端出金申请](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/MetaComp法币通道/withdraw.html)
+
 ## 客户端 · 收款地址簿
 
 - [银行账户 · VA 出金](https://xieyi0734-art.github.io/yasbe-prototypes/prototypes/va-withdraw/index.html#bank)
